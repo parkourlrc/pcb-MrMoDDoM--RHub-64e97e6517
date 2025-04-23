@@ -1,4 +1,5 @@
 (fp_lib_table
   (version 7)
   (lib (name "SL2.1A")(type "KiCad")(uri "${KIPRJMOD}/SL2-1A/footprint.pretty")(options "")(descr ""))
+  (lib (name "QHHTZB6.3")(type "KiCad")(uri "${KIPRJMOD}/QHHTZB6.3")(options "")(descr ""))
 )
