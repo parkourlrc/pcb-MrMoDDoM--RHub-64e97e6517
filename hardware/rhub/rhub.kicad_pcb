@@ -1549,7 +1549,7 @@
 		(path "/adb0da36-d8ed-4482-b25d-b9a3808f7a23")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start 1.33 1.270001)
 			(end 1.33 31.81)
@@ -2089,7 +2089,7 @@
 		(path "/b996cd7d-98a8-47da-b5fc-cb79be6464ae")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
@@ -6198,7 +6198,7 @@
 		(path "/d5256fb3-2963-4fca-a7f3-3e4f89c057d4")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
@@ -8865,7 +8865,7 @@
 		(path "/22b11afc-226d-4ca9-90fd-dd547574ef28")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
@@ -8968,7 +8968,7 @@
 		(path "/1a12c1eb-abb8-4d7d-bfa6-7aad837dafc0")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr smd exclude_from_pos_files)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -0.153641 0.38)
 			(end 0.153641 0.38)
@@ -10955,7 +10955,7 @@
 		(path "/ba59068c-b604-4731-a5ff-2bb7e2dcbf52")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
@@ -12426,7 +12426,7 @@
 		(path "/380eb971-b15d-4e8f-9536-602b5edaed33")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -1.9 -1.8)
 			(end -1.9 1.8)
@@ -12601,7 +12601,7 @@
 		(path "/97450bf7-e087-4247-a3b3-adbaac1681b3")
 		(sheetname "/")
 		(sheetfile "rhub.kicad_sch")
-		(attr exclude_from_pos_files)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 0 0.7)
