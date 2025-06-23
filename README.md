@@ -1,11 +1,11 @@
 # RHub - WIP
 
-**RHub** is an open-source hardware and firmware project for a **Remote USB Hub** that allows you to **control the power state of USB ports remotely from your computer**.  
+**RHub** is an open-source hardware and firmware project for a **Remote controllable USB Hub** that allows you to **control the power state of USB ports remotely from your computer**.  
 It’s designed to be simple, reliable, and easily integrable into test benches, automation setups, or personal workspace tools.
 
 > ⚠️ **Work in Progress**  
 > RHub is currently in **open beta**, version **v0.1**.  
-> The project is developed in collaboration with [**Ceres**](https://ceres-c.it/) and within the [**MuHack hackerspace**](https://muhack.org/).
+> The project is developed in collaboration with [**Ceres**](https://ceres-c.it/) at the [**MuHack hackerspace**](https://muhack.org/).
 
 ![RHub](images/RHub_v0.1.png)
 
