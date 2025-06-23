@@ -5,7 +5,7 @@ It’s designed to be simple, reliable, and easily integrable into test benches,
 
 > ⚠️ **Work in Progress**  
 > RHub is currently in **open beta**, version **v0.1**.  
-> The project is developed in collaboration with [**Ceres**](https://ceres-c.it/) and within the **MuHack hackerspace**.
+> The project is developed in collaboration with [**Ceres**](https://ceres-c.it/) and within the [**MuHack hackerspace**](https://muhack.org/).
 
 ![RHub](images/RHub_v0.1.png)
 
