@@ -1,5 +1,25 @@
 from machine import Pin
+import time
 import sys
+
+VERSION = "0.1v"
+
+def print_banner():
+    banner = """
+
+██████╗ ██╗  ██╗██╗   ██╗██████╗ 
+██╔══██╗██║  ██║██║   ██║██╔══██╗
+██████╔╝███████║██║   ██║██████╔╝
+██╔══██╗██╔══██║██║   ██║██╔══██╗
+██║  ██║██║  ██║╚██████╔╝██████╔╝
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═════╝ 
+                                 
+    """
+    print(banner)
+
+def print_version():
+    version = "RHub: Remote controllable USB hub - " + VERSION
+    print(version)
 
 # Configure the pins - ATM the number are inverted
 usb_ports = {
@@ -57,7 +77,11 @@ def process_command(cmd):
         print("Unknown command. Use: on/off pin1|pin2|pin3 or status.")
 
 # Main loop
-print("Ready. Commands: on usbX, off usbX, status")
+time.sleep(1)  # Allow time for the system to stabilize
+print_banner()
+print_version()
+print_help()
+
 while True:
     try:
         line = sys.stdin.readline()
